@@ -1,0 +1,17 @@
+.venv/
+venv/
+
+data/known_faces/
+data/encodings.pkl
+data/temp.jpg
+
+logs/
+
+__pycache__/
+*.pyc
+*.pyo
+src/__pycache__/
+
+.vscode/
+
+*_locked/
